@@ -20,10 +20,10 @@ As of right now, this project is in early development. As such, it's incomplete 
 
 Users will be able to select either a static brightness level 0%-100% or dynamic brightness (which uses the built-in ambient light sensor on the UltraFine display to dynamically set a relatively comfortable brightness level as lighting conditions change).
 
-## Dynamic Brightness Control
+### Dynamic Brightness Control
 
 Using the ambient light sensor built into the UltraFine display, the tool will dynamically change the display's brightness level to align with the ambient light in the space it's in.
 
-### Custom Dynamic Brightness Constraints
+#### Custom Dynamic Brightness Constraints
 
 Users can set the minimum and maximum brightness levels that the dynamic brightness control can use. Great for ensuring you don't burn out your retinas!
